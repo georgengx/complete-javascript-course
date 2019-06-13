@@ -4,9 +4,9 @@
   "description": "forkify project",
   "main": "index.js",
   "scripts": {
-    "dev": "webpack --mode development",
-    "build": "webpack --mode production",
-    "start": "webpack-dev-server --mode development --open"
+    "dev": "node init && webpack --mode development",
+    "build": "node init && webpack --mode production",
+    "start": "node init && webpack-dev-server --mode development --open"
   },
   "author": "Jonas Schmedtmann",
   "license": "ISC",
